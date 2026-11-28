@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T00:43:07.715853-06:00",
+  "last_updated": "2026-11-28T13:55:48.898062-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -217,19 +217,19 @@
       "lp": [
         {
           "name": "KEN",
-          "lp": 204132
+          "lp": 204592
         }
       ],
       "current_mr": [
         {
           "name": "KEN",
-          "mr": 1834
+          "mr": 1845
         }
       ],
       "highest_mr": [
         {
           "name": "KEN",
-          "mr": 1839
+          "mr": 1845
         }
       ]
     },
@@ -872,7 +872,7 @@
     },
     "4137492229": {
       "username": "SamStrafe",
-      "platform": "https://www.streetfighter.com/6/buckler/assets/images/common/icon_cross.png",
+      "platform": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
       "lp": [],
       "current_mr": [],
       "highest_mr": []
@@ -1080,7 +1080,7 @@
       "lp": [
         {
           "name": "KEN",
-          "lp": 93928
+          "lp": 93908
         }
       ],
       "current_mr": [
@@ -1128,7 +1128,7 @@
         },
         {
           "name": "YASMINE",
-          "lp": 189421
+          "lp": 193409
         },
         {
           "name": "AKUMA",
@@ -1142,7 +1142,7 @@
       "current_mr": [
         {
           "name": "YASMINE",
-          "mr": 1850
+          "mr": 1845
         },
         {
           "name": "KIMBERLY",
@@ -1160,7 +1160,7 @@
       "highest_mr": [
         {
           "name": "YASMINE",
-          "mr": 1859
+          "mr": 1875
         },
         {
           "name": "KIMBERLY",
