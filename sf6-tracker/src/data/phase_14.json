@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T13:55:48.898062-06:00",
+  "last_updated": "2026-11-29T00:02:19.031249-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -83,7 +83,7 @@
         },
         {
           "name": "LUKE",
-          "lp": 34196
+          "lp": 34176
         },
         {
           "name": "CHUN-LI",
@@ -113,7 +113,7 @@
         },
         {
           "name": "LUKE",
-          "mr": 1404
+          "mr": 1361
         }
       ],
       "highest_mr": [
@@ -273,13 +273,13 @@
       "lp": [
         {
           "name": "ELENA",
-          "lp": 198900
+          "lp": 199710
         }
       ],
       "current_mr": [
         {
           "name": "ELENA",
-          "mr": 1536
+          "mr": 1561
         }
       ],
       "highest_mr": [
@@ -572,7 +572,7 @@
       "lp": [
         {
           "name": "MARISA",
-          "lp": 225413
+          "lp": 225383
         },
         {
           "name": "ZANGIEF",
@@ -582,7 +582,7 @@
       "current_mr": [
         {
           "name": "MARISA",
-          "mr": 1563
+          "mr": 1558
         }
       ],
       "highest_mr": [
@@ -872,7 +872,7 @@
     },
     "4137492229": {
       "username": "SamStrafe",
-      "platform": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "platform": "https://www.streetfighter.com/6/buckler/assets/images/common/icon_cross.png",
       "lp": [],
       "current_mr": [],
       "highest_mr": []
@@ -1102,19 +1102,19 @@
       "lp": [
         {
           "name": "ALEX",
-          "lp": 79598
+          "lp": 81837
         }
       ],
       "current_mr": [
         {
           "name": "ALEX",
-          "mr": 1477
+          "mr": 1503
         }
       ],
       "highest_mr": [
         {
           "name": "ALEX",
-          "mr": 1490
+          "mr": 1503
         }
       ]
     },
@@ -1128,7 +1128,7 @@
         },
         {
           "name": "YASMINE",
-          "lp": 193409
+          "lp": 197886
         },
         {
           "name": "AKUMA",
@@ -1142,7 +1142,7 @@
       "current_mr": [
         {
           "name": "YASMINE",
-          "mr": 1845
+          "mr": 1839
         },
         {
           "name": "KIMBERLY",
