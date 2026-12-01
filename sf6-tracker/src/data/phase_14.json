@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T00:37:25.535601-06:00",
+  "last_updated": "2026-11-30T19:26:58.491538-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -489,7 +489,7 @@
       "lp": [
         {
           "name": "ED",
-          "lp": 347169
+          "lp": 347801
         },
         {
           "name": "INGRID",
@@ -515,7 +515,7 @@
       "current_mr": [
         {
           "name": "ED",
-          "mr": 1659
+          "mr": 1637
         },
         {
           "name": "INGRID",
@@ -883,7 +883,7 @@
     },
     "3314423216": {
       "username": "LxRuthLesSxL",
-      "platform": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+      "platform": "https://www.streetfighter.com/6/buckler/assets/images/common/icon_cross.png",
       "lp": [
         {
           "name": "JP",
@@ -891,13 +891,13 @@
         },
         {
           "name": "M. BISON",
-          "lp": 50003
+          "lp": 49923
         }
       ],
       "current_mr": [
         {
           "name": "M. BISON",
-          "mr": 1507
+          "mr": 1487
         },
         {
           "name": "JP",
@@ -1084,13 +1084,13 @@
       "lp": [
         {
           "name": "KEN",
-          "lp": 93908
+          "lp": 94168
         }
       ],
       "current_mr": [
         {
           "name": "KEN",
-          "mr": 1398
+          "mr": 1399
         }
       ],
       "highest_mr": [
