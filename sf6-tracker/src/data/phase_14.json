@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T04:29:02.844282-06:00",
+  "last_updated": "2026-12-03T08:52:00.170477-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -7,7 +7,7 @@
       "lp": [
         {
           "name": "AKUMA",
-          "lp": 373057
+          "lp": 373137
         }
       ],
       "current_mr": [
@@ -277,13 +277,13 @@
       "lp": [
         {
           "name": "ELENA",
-          "lp": 204401
+          "lp": 206718
         }
       ],
       "current_mr": [
         {
           "name": "ELENA",
-          "mr": 1572
+          "mr": 1592
         }
       ],
       "highest_mr": [
@@ -314,7 +314,7 @@
         },
         {
           "name": "INGRID",
-          "lp": 67008
+          "lp": 66968
         },
         {
           "name": "CAMMY",
@@ -332,7 +332,7 @@
         },
         {
           "name": "INGRID",
-          "mr": 1460
+          "mr": 1440
         },
         {
           "name": "CAMMY",
@@ -489,7 +489,7 @@
       "lp": [
         {
           "name": "ED",
-          "lp": 348823
+          "lp": 349363
         },
         {
           "name": "GUILE",
@@ -519,7 +519,7 @@
       "current_mr": [
         {
           "name": "ED",
-          "mr": 1672
+          "mr": 1666
         },
         {
           "name": "INGRID",
@@ -541,7 +541,7 @@
         },
         {
           "name": "ED",
-          "mr": 1684
+          "mr": 1686
         },
         {
           "name": "ZANGIEF",
@@ -562,13 +562,13 @@
       "lp": [
         {
           "name": "ED",
-          "lp": 198710
+          "lp": 198770
         }
       ],
       "current_mr": [
         {
           "name": "ED",
-          "mr": 1582
+          "mr": 1587
         }
       ],
       "highest_mr": [
@@ -690,13 +690,13 @@
       "lp": [
         {
           "name": "KEN",
-          "lp": 372229
+          "lp": 372419
         }
       ],
       "current_mr": [
         {
           "name": "KEN",
-          "mr": 1430
+          "mr": 1459
         }
       ],
       "highest_mr": [
