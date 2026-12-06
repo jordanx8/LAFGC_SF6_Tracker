@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T14:14:29.198853-06:00",
+  "last_updated": "2026-12-06T00:13:15.390142-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -277,13 +277,13 @@
       "lp": [
         {
           "name": "ELENA",
-          "lp": 209394
+          "lp": 211814
         }
       ],
       "current_mr": [
         {
           "name": "ELENA",
-          "mr": 1612
+          "mr": 1606
         }
       ],
       "highest_mr": [
@@ -533,7 +533,7 @@
         },
         {
           "name": "ELENA",
-          "lp": 23910
+          "lp": 24272
         },
         {
           "name": "E. HONDA",
@@ -1164,15 +1164,19 @@
       "lp": [
         {
           "name": "KIMBERLY",
-          "lp": 314396
+          "lp": 315036
         },
         {
           "name": "YASMINE",
-          "lp": 201076
+          "lp": 202836
         },
         {
           "name": "AKUMA",
           "lp": 94928
+        },
+        {
+          "name": "RYU",
+          "lp": 80490
         },
         {
           "name": "ARJUN",
@@ -1182,15 +1186,19 @@
       "current_mr": [
         {
           "name": "YASMINE",
-          "mr": 1911
+          "mr": 1926
         },
         {
           "name": "KIMBERLY",
-          "mr": 1873
+          "mr": 1863
         },
         {
           "name": "AKUMA",
           "mr": 1586
+        },
+        {
+          "name": "RYU",
+          "mr": 1523
         },
         {
           "name": "ARJUN",
@@ -1200,11 +1208,11 @@
       "highest_mr": [
         {
           "name": "YASMINE",
-          "mr": 1925
+          "mr": 1926
         },
         {
           "name": "KIMBERLY",
-          "mr": 1873
+          "mr": 1886
         },
         {
           "name": "ARJUN",
@@ -1213,6 +1221,10 @@
         {
           "name": "AKUMA",
           "mr": 1634
+        },
+        {
+          "name": "RYU",
+          "mr": 1549
         }
       ]
     },
