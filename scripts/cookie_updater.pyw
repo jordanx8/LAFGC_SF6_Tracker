@@ -422,6 +422,9 @@ class CookieUpdaterApp:
 
 def main():
     root = tk.Tk()
+    icon = Path(__file__).with_suffix(".ico")
+    if icon.is_file():
+        root.iconbitmap(default=str(icon))
     CookieUpdaterApp(root)
     root.mainloop()
 
