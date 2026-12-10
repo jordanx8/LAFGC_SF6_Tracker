@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T14:13:41.842692-06:00",
+  "last_updated": "2026-12-09T19:20:34.802979-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -7,19 +7,19 @@
       "lp": [
         {
           "name": "AKUMA",
-          "lp": 373632
+          "lp": 373962
         }
       ],
       "current_mr": [
         {
           "name": "AKUMA",
-          "mr": 1613
+          "mr": 1646
         }
       ],
       "highest_mr": [
         {
           "name": "AKUMA",
-          "mr": 1623
+          "mr": 1646
         }
       ]
     },
@@ -87,7 +87,7 @@
         },
         {
           "name": "CHUN-LI",
-          "lp": 22803
+          "lp": 22919
         },
         {
           "name": "RYU",
@@ -95,7 +95,7 @@
         },
         {
           "name": "MANON",
-          "lp": 20371
+          "lp": 20551
         },
         {
           "name": "BLANKA",
@@ -221,13 +221,13 @@
       "lp": [
         {
           "name": "KEN",
-          "lp": 206782
+          "lp": 232901
         }
       ],
       "current_mr": [
         {
           "name": "KEN",
-          "mr": 1901
+          "mr": 1861
         }
       ],
       "highest_mr": [
@@ -277,13 +277,13 @@
       "lp": [
         {
           "name": "ELENA",
-          "lp": 212792
+          "lp": 215155
         }
       ],
       "current_mr": [
         {
           "name": "ELENA",
-          "mr": 1564
+          "mr": 1563
         }
       ],
       "highest_mr": [
@@ -306,45 +306,61 @@
       "lp": [
         {
           "name": "AKUMA",
-          "lp": 285993
+          "lp": 285963
         },
         {
           "name": "LUKE",
-          "lp": 255652
+          "lp": 257068
+        },
+        {
+          "name": "RYU",
+          "lp": 132717
         },
         {
           "name": "INGRID",
-          "lp": 66968
+          "lp": 67478
         },
         {
           "name": "CAMMY",
-          "lp": 56385
+          "lp": 67293
         },
         {
           "name": "MAI",
-          "lp": 51207
+          "lp": 51667
+        },
+        {
+          "name": "YASMINE",
+          "lp": 25763
         }
       ],
       "current_mr": [
         {
           "name": "LUKE",
-          "mr": 1535
+          "mr": 1547
+        },
+        {
+          "name": "RYU",
+          "mr": 1500
         },
         {
           "name": "AKUMA",
-          "mr": 1503
+          "mr": 1500
         },
         {
           "name": "MAI",
-          "mr": 1484
+          "mr": 1493
         },
         {
-          "name": "INGRID",
-          "mr": 1440
+          "name": "YASMINE",
+          "mr": 1492
         },
         {
           "name": "CAMMY",
-          "mr": 1363
+          "mr": 1432
+        },
+        {
+          "name": "INGRID",
+          "mr": 1420
         }
       ],
       "highest_mr": [
@@ -362,11 +378,15 @@
         },
         {
           "name": "CAMMY",
-          "mr": 1460
+          "mr": 1521
         },
         {
           "name": "MAI",
           "mr": 1504
+        },
+        {
+          "name": "YASMINE",
+          "mr": 1492
         }
       ]
     },
@@ -390,7 +410,7 @@
       "lp": [
         {
           "name": "CAMMY",
-          "lp": 232654
+          "lp": 233582
         },
         {
           "name": "LUKE",
@@ -410,7 +430,7 @@
       "highest_mr": [
         {
           "name": "CAMMY",
-          "mr": 1682
+          "mr": 1696
         },
         {
           "name": "LUKE",
@@ -513,7 +533,11 @@
       "lp": [
         {
           "name": "ED",
-          "lp": 351533
+          "lp": 352570
+        },
+        {
+          "name": "A.K.I.",
+          "lp": 86477
         },
         {
           "name": "GUILE",
@@ -547,7 +571,7 @@
       "current_mr": [
         {
           "name": "ED",
-          "mr": 1700
+          "mr": 1674
         },
         {
           "name": "INGRID",
@@ -556,6 +580,10 @@
         {
           "name": "GUILE",
           "mr": 1510
+        },
+        {
+          "name": "A.K.I.",
+          "mr": 1502
         },
         {
           "name": "ZANGIEF",
@@ -574,6 +602,10 @@
         {
           "name": "ZANGIEF",
           "mr": 1501
+        },
+        {
+          "name": "A.K.I.",
+          "mr": 1520
         }
       ]
     },
@@ -590,13 +622,13 @@
       "lp": [
         {
           "name": "ED",
-          "lp": 198770
+          "lp": 199050
         }
       ],
       "current_mr": [
         {
           "name": "ED",
-          "mr": 1587
+          "mr": 1559
         }
       ],
       "highest_mr": [
@@ -612,7 +644,7 @@
       "lp": [
         {
           "name": "MARISA",
-          "lp": 225383
+          "lp": 225523
         },
         {
           "name": "ZANGIEF",
@@ -622,13 +654,13 @@
       "current_mr": [
         {
           "name": "MARISA",
-          "mr": 1558
+          "mr": 1569
         }
       ],
       "highest_mr": [
         {
           "name": "MARISA",
-          "mr": 1580
+          "mr": 1581
         }
       ]
     },
@@ -638,13 +670,13 @@
       "lp": [
         {
           "name": "JAMIE",
-          "lp": 65938
+          "lp": 65858
         }
       ],
       "current_mr": [
         {
           "name": "JAMIE",
-          "mr": 1493
+          "mr": 1486
         }
       ],
       "highest_mr": [
@@ -689,13 +721,13 @@
       "lp": [
         {
           "name": "RYU",
-          "lp": 313250
+          "lp": 313260
         }
       ],
       "current_mr": [
         {
           "name": "RYU",
-          "mr": 1525
+          "mr": 1528
         }
       ],
       "highest_mr": [
@@ -718,13 +750,13 @@
       "lp": [
         {
           "name": "KEN",
-          "lp": 372419
+          "lp": 372389
         }
       ],
       "current_mr": [
         {
           "name": "KEN",
-          "mr": 1459
+          "mr": 1454
         }
       ],
       "highest_mr": [
@@ -811,27 +843,27 @@
       "lp": [
         {
           "name": "CHUN-LI",
-          "lp": 238310
+          "lp": 247341
         },
         {
           "name": "INGRID",
-          "lp": 48580
+          "lp": 54547
         }
       ],
       "current_mr": [
         {
           "name": "CHUN-LI",
-          "mr": 1453
+          "mr": 1552
         },
         {
           "name": "INGRID",
-          "mr": 1426
+          "mr": 1479
         }
       ],
       "highest_mr": [
         {
           "name": "CHUN-LI",
-          "mr": 1553
+          "mr": 1638
         },
         {
           "name": "INGRID",
@@ -923,7 +955,7 @@
       "lp": [
         {
           "name": "JP",
-          "lp": 96452
+          "lp": 97102
         },
         {
           "name": "M. BISON",
@@ -937,7 +969,7 @@
         },
         {
           "name": "JP",
-          "mr": 1437
+          "mr": 1448
         }
       ],
       "highest_mr": [
@@ -992,9 +1024,24 @@
     "1179583394": {
       "username": "RxG YoungCam",
       "platform": "https://www.streetfighter.com/6/buckler/assets/images/common/icon_cross.png",
-      "lp": [],
-      "current_mr": [],
-      "highest_mr": []
+      "lp": [
+        {
+          "name": "RYU",
+          "lp": 62609
+        }
+      ],
+      "current_mr": [
+        {
+          "name": "RYU",
+          "mr": 1468
+        }
+      ],
+      "highest_mr": [
+        {
+          "name": "RYU",
+          "mr": 1478
+        }
+      ]
     },
     "1111640830": {
       "username": "Crimson Brave",
@@ -1168,7 +1215,7 @@
         },
         {
           "name": "YASMINE",
-          "lp": 202836
+          "lp": 206798
         },
         {
           "name": "AKUMA",
@@ -1176,7 +1223,7 @@
         },
         {
           "name": "RYU",
-          "lp": 80490
+          "lp": 85227
         },
         {
           "name": "ARJUN",
@@ -1186,19 +1233,19 @@
       "current_mr": [
         {
           "name": "YASMINE",
-          "mr": 1926
+          "mr": 1871
         },
         {
           "name": "KIMBERLY",
           "mr": 1863
         },
         {
-          "name": "AKUMA",
-          "mr": 1586
+          "name": "RYU",
+          "mr": 1597
         },
         {
-          "name": "RYU",
-          "mr": 1523
+          "name": "AKUMA",
+          "mr": 1586
         },
         {
           "name": "ARJUN",
@@ -1208,7 +1255,7 @@
       "highest_mr": [
         {
           "name": "YASMINE",
-          "mr": 1926
+          "mr": 1936
         },
         {
           "name": "KIMBERLY",
@@ -1224,7 +1271,7 @@
         },
         {
           "name": "RYU",
-          "mr": 1549
+          "mr": 1602
         }
       ]
     },
