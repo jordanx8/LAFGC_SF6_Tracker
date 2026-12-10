@@ -1,0 +1,15 @@
+{
+ "fighter_banner_info": {
+  "personal_info": {
+   "fighter_id": "TestFighter",
+   "short_id": 1234567890,
+   "platform_id": 2,
+   "platform_name": "PlayStation",
+   "platform_tool_name": "playstation"
+  }
+ },
+ "play": {
+  "current_season_id": 14
+ },
+ "sid": 1234567890
+}

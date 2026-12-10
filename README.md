@@ -16,7 +16,7 @@ See it live here: https://jordanx8.github.io/LAFGC_SF6_Tracker/
 ### Prerequisites
 - Node.js 18+
 - Python 3.11+
-- Chrome/ChromeDriver (for scraping)
+- Google Chrome (only for the cookie updater)
 
 ### Installation
 
@@ -97,6 +97,15 @@ Capcom's login page now has a Cloudflare check, so the automated
 The session lasts about 30 days, so run it roughly once a month.
 
 ### Scraping Commands
+
+The scraper calls CFN's JSON endpoints directly; it doesn't need a browser.
+It reads the cookies from the `SESSION_COOKIES` environment variable. Locally,
+load them from the file the cookie updater saves:
+
+```powershell
+$env:SESSION_COOKIES = Get-Content session_cookies.json -Raw
+```
+
 ```bash
 # Scrape all players (latest phase)
 python scripts/scrape_cfn.py
@@ -111,6 +120,17 @@ python scripts/scrape_cfn.py --phase 11
 python scripts/scrape_cfn.py --phase all
 ```
 
+`SCRAPE_CONCURRENCY` sets how many players are fetched at once (default 4).
+A full scrape of every player takes about a minute. If the cookies have
+expired, the scraper exits with an error and leaves the data files unchanged.
+
+### Tests
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest
+```
+
 ## GitHub Actions Setup
 
 Add these secrets to your repository (Settings → Secrets):
@@ -123,7 +143,7 @@ Add these secrets to your repository (Settings → Secrets):
 ## Tech Stack
 
 - **Frontend:** React 19, Vite
-- **Scraping:** Python, Selenium, ChromeDriver
+- **Scraping:** Python, `requests` against CFN's JSON endpoints (Selenium only for cookie refresh)
 - **Automation:** GitHub Actions
 
 ## Project Structure
@@ -132,6 +152,8 @@ Add these secrets to your repository (Settings → Secrets):
 CFN_Scraper/
 ├── scripts/                  # Python scripts
 │   ├── scrape_cfn.py         # Main scraper
+│   ├── buckler_client.py     # HTTP client for CFN's JSON endpoints
+│   ├── cfn_data.py           # API -> phase data mapping and merge
 │   ├── cookie_updater.pyw    # Desktop app: log in, push cookies to GitHub
 │   ├── refresh_cookies.py    # Old automated login (blocked by Cloudflare)
 │   └── parse_json_changes.py # Discord change notifications
@@ -139,6 +161,7 @@ CFN_Scraper/
 │   └── src/data/
 │       ├── players.json      # Player IDs (edit this!)
 │       └── phase_*.json      # Scraped data
+├── tests/                    # pytest suite
 ├── requirements.txt
 └── .github/workflows/        # Automation
 ```
