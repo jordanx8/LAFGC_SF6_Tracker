@@ -55,14 +55,16 @@ Results are collected per phase in memory. Each `phase_N.json` is merged and wri
 Read `play.current_season_id` from the first player's `play.json`. It is the current phase, and also the highest one, because CFN's Phase dropdown offers only phases up to the current one. `--phase all` means `1..current`. This keeps the existing assumption, also made by sf6_tracker, that CFN's season ID equals the phase number. The first task confirms it against the live dropdown.
 
 ### 5. Mapping API values to the existing output
-- `name` = `character_alpha`.
-- `lp`: include when `is_played` is true and `league_point >= 0`. CFN uses `-1` for an unplayed character, which the page shows as `---`.
+- `name` = `character_alpha`. Each list is ordered by value, highest first, with ties by `character_sort`. That is the profile page's display order, so the first run doesn't reorder existing files.
+- `lp`: include when `league_point >= 0`. CFN uses `-1` for a character not ranked in the phase, which the page shows as `---`. Live data showed `is_played` is `true` even for those characters, so it is not used.
 - `current_mr`: include when `master_rating > 0`.
 - `highest_mr`: from the `peak: true` response, include when `master_rating > 0`.
-- `username` = `personal_info.fighter_id`.
-- `platform`: map `personal_info.platform_name` (or a platform id) to the two icon URLs the site already uses (`icon_playstation.png`, `icon_cross.png`). An unknown value yields `None`, which the merge already treats as "keep existing".
+- `username` = `personal_info.fighter_id`. This matched the stored username for every sampled player.
+- `platform` = `…/assets/images/common/icon_<platform_tool_name>.png`. Sampling showed `platform_tool_name` is `playstation` for PlayStation players and `cross` for crossplay PC/Xbox players (`platform_id` 4, 5 and 9). That reproduces both icon URLs in the data today with no lookup table. A missing or malformed value yields `None`, which the merge already treats as "keep existing".
 
 These thresholds are checked by the parity task (decision 8). They are not taken as given.
+
+**Parity result (2026-12-10):** the same 6 players (4 with the most characters, 2 with no MR, all crossplay) were scraped for phase 14 by `scrape_cfn_selenium.py` and the new scraper side by side. After switching to value-descending order, `username`, `platform`, `lp`, `current_mr` and `highest_mr` were identical for all 6. The Selenium run took about 103 s and the HTTP run 8 s.
 
 ### 6. Session-expiry detection
 Treat these as an expired session and raise a dedicated exception:
@@ -89,6 +91,7 @@ Move the existing merge block (empty-list preservation, highest-MR max) into a p
 ## Risks / Trade-offs
 
 - **[Risk] CFN or its CDN blocks or challenges non-browser clients from GitHub Actions' datacenter IPs.** → First task: a throwaway `workflow_dispatch` check that makes one `play` call and one `leagueinfo` call from Actions with the real secret. If it is blocked, stop and keep Selenium. The fallback in that case is the in-browser optimizations: one `execute_script` per list and skipping no-op dropdown selections.
+  - **Result (2026-12-10, Actions run 48446612877): PASS.** Plain `requests` with the Chrome 120 User-Agent and the `SESSION_COOKIES` secret got HTTP 200 from the profile page (with `__NEXT_DATA__`), `play.json` (`current_season_id=14`, no login redirect), `act/leagueinfo` (33 characters) and `act/highest/master_rating_info` (33 characters). There was no challenge or block. The same check passed locally. `current_season_id=14` matches the Selenium scraper's dropdown detection ("current phase: 14, highest available: 14"), confirming decision 4.
 - **[Risk] Undocumented endpoints change shape or path.** → Parse defensively; one bad player is skipped, not fatal. Build-ID re-resolution handles redeploys. A parity run against the current scraper confirms the mapping before cut-over.
 - **[Risk] Faster, concurrent requests look abusive and get the account flagged.** → Cap concurrency at 4 by default, back off on 429, and add no per-request jitter tuning beyond that. Total requests per scheduled run (about 81 × 3 = 243) are fewer than the browser run makes today, since the browser also loads page assets.
 - **[Risk] Season ID ≠ phase number in a future CFN change.** → The first task checks `current_season_id` against the live Phase dropdown. If they diverge, the mapping is one function to update.
@@ -106,4 +109,4 @@ Rollback: revert the swap commit. The workflows would need Chrome setup back, wh
 
 ## Open Questions
 
-- Exact `platform_name` / platform id values CFN returns for PlayStation, Steam and Xbox players. Capture them during the parity step to complete the icon map. This affects only one lookup table.
+_None. The platform icon question was answered by sampling live data (decision 5)._

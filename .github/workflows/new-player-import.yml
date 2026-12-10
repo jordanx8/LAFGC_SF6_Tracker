@@ -54,15 +54,6 @@ jobs:
         if: steps.missing_ids.outputs.missing_ids != ''
         run: |
           pip install -r requirements.txt
-      - name: Setup Chrome and ChromeDriver
-        if: steps.missing_ids.outputs.missing_ids != ''
-        id: setup-chrome
-        uses: nanasess/setup-chromedriver@v2
-      - name: Display Chrome and ChromeDriver versions
-        if: steps.missing_ids.outputs.missing_ids != ''
-        run: |
-          google-chrome --version
-          chromedriver --version
       - name: Run scraper for missing IDs
         if: steps.missing_ids.outputs.missing_ids != ''
         env:
@@ -70,7 +61,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           GITHUB_ACTIONS: true
-          CHROMEDRIVER_PATH: /usr/local/bin/chromedriver
+          PYTHONUNBUFFERED: '1'
         run: |
           IDS="${{ steps.missing_ids.outputs.missing_ids }}"
 

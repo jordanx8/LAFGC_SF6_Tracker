@@ -1,3 +1,4 @@
 .venv
 session_cookies.json
-scripts/__pycache__
+__pycache__/
+.pytest_cache/

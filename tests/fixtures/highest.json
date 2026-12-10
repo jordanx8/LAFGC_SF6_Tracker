@@ -1,0 +1,468 @@
+{
+ "response": {
+  "character_league_infos": [
+   {
+    "character_id": 1,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Ryu",
+    "character_alpha": "RYU",
+    "character_tool_name": "ryu",
+    "character_sort": 12
+   },
+   {
+    "character_id": 2,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Luke",
+    "character_alpha": "LUKE",
+    "character_tool_name": "luke",
+    "character_sort": 2
+   },
+   {
+    "character_id": 3,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Kimberly",
+    "character_alpha": "KIMBERLY",
+    "character_tool_name": "kimberly",
+    "character_sort": 5
+   },
+   {
+    "character_id": 4,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Chun-Li",
+    "character_alpha": "CHUN-LI",
+    "character_tool_name": "chunli",
+    "character_sort": 17
+   },
+   {
+    "character_id": 5,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Manon",
+    "character_alpha": "MANON",
+    "character_tool_name": "manon",
+    "character_sort": 4
+   },
+   {
+    "character_id": 6,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Zangief",
+    "character_alpha": "ZANGIEF",
+    "character_tool_name": "zangief",
+    "character_sort": 18
+   },
+   {
+    "character_id": 7,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "JP",
+    "character_alpha": "JP",
+    "character_tool_name": "jp",
+    "character_sort": 8
+   },
+   {
+    "character_id": 8,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Dhalsim",
+    "character_alpha": "DHALSIM",
+    "character_tool_name": "dhalsim",
+    "character_sort": 19
+   },
+   {
+    "character_id": 9,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Cammy",
+    "character_alpha": "CAMMY",
+    "character_tool_name": "cammy",
+    "character_sort": 11
+   },
+   {
+    "character_id": 10,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Ken",
+    "character_alpha": "KEN",
+    "character_tool_name": "ken",
+    "character_sort": 16
+   },
+   {
+    "character_id": 11,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Dee Jay",
+    "character_alpha": "DEE JAY",
+    "character_tool_name": "deejay",
+    "character_sort": 10
+   },
+   {
+    "character_id": 12,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Lily",
+    "character_alpha": "LILY",
+    "character_tool_name": "lily",
+    "character_sort": 7
+   },
+   {
+    "character_id": 13,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "A.K.I.",
+    "character_alpha": "A.K.I.",
+    "character_tool_name": "aki",
+    "character_sort": 21
+   },
+   {
+    "character_id": 14,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Rashid",
+    "character_alpha": "RASHID",
+    "character_tool_name": "rashid",
+    "character_sort": 20
+   },
+   {
+    "character_id": 15,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Blanka",
+    "character_alpha": "BLANKA",
+    "character_tool_name": "blanka",
+    "character_sort": 14
+   },
+   {
+    "character_id": 16,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Juri",
+    "character_alpha": "JURI",
+    "character_tool_name": "juri",
+    "character_sort": 9
+   },
+   {
+    "character_id": 17,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Marisa",
+    "character_alpha": "MARISA",
+    "character_tool_name": "marisa",
+    "character_sort": 6
+   },
+   {
+    "character_id": 18,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Guile",
+    "character_alpha": "GUILE",
+    "character_tool_name": "guile",
+    "character_sort": 15
+   },
+   {
+    "character_id": 19,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Ed",
+    "character_alpha": "ED",
+    "character_tool_name": "ed",
+    "character_sort": 22
+   },
+   {
+    "character_id": 20,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Edmond Honda",
+    "character_alpha": "E. HONDA",
+    "character_tool_name": "honda",
+    "character_sort": 13
+   },
+   {
+    "character_id": 21,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Jamie",
+    "character_alpha": "JAMIE",
+    "character_tool_name": "jamie",
+    "character_sort": 3
+   },
+   {
+    "character_id": 22,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 36,
+     "master_league": 40,
+     "master_rating": 1650,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Akuma",
+    "character_alpha": "AKUMA",
+    "character_tool_name": "gouki",
+    "character_sort": 23
+   },
+   {
+    "character_id": 25,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Sagat",
+    "character_alpha": "SAGAT",
+    "character_tool_name": "sagat",
+    "character_sort": 28
+   },
+   {
+    "character_id": 26,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "M. Bison",
+    "character_alpha": "M. BISON",
+    "character_tool_name": "vega",
+    "character_sort": 24
+   },
+   {
+    "character_id": 27,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Terry",
+    "character_alpha": "TERRY",
+    "character_tool_name": "terry",
+    "character_sort": 25
+   },
+   {
+    "character_id": 28,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Mai",
+    "character_alpha": "MAI",
+    "character_tool_name": "mai",
+    "character_sort": 26
+   },
+   {
+    "character_id": 29,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Elena",
+    "character_alpha": "ELENA",
+    "character_tool_name": "elena",
+    "character_sort": 27
+   },
+   {
+    "character_id": 30,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "C. Viper",
+    "character_alpha": "C. VIPER",
+    "character_tool_name": "cviper",
+    "character_sort": 29
+   },
+   {
+    "character_id": 31,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Alex",
+    "character_alpha": "ALEX",
+    "character_tool_name": "alex",
+    "character_sort": 30
+   },
+   {
+    "character_id": 254,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Random",
+    "character_alpha": "RANDOM",
+    "character_tool_name": "random",
+    "character_sort": 254
+   },
+   {
+    "character_id": 32,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Ingrid",
+    "character_alpha": "INGRID",
+    "character_tool_name": "ingrid",
+    "character_sort": 31
+   },
+   {
+    "character_id": 33,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Yasmine",
+    "character_alpha": "YASMINE",
+    "character_tool_name": "yasmine",
+    "character_sort": 32
+   },
+   {
+    "character_id": 34,
+    "league_info": {
+     "league_point": 0,
+     "league_rank": 0,
+     "master_league": 0,
+     "master_rating": 0,
+     "master_rating_ranking": 0
+    },
+    "character_name": "Arjun",
+    "character_alpha": "ARJUN",
+    "character_tool_name": "arjun",
+    "character_sort": 33
+   }
+  ]
+ }
+}
