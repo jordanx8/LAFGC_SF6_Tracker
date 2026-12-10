@@ -84,11 +84,17 @@ git push origin add-player-yourname
 ## Manual Scraping
 
 ### Setup Authentication
-```bash
-export CAPCOM_USERNAME="your_email@example.com"
-export CAPCOM_PASSWORD="your_password"
-python scripts/refresh_cookies.py
-```
+
+Capcom's login page now has a Cloudflare check, so the automated
+`refresh_cookies.py` login no longer works. Use the desktop cookie updater instead
+(Windows, needs Google Chrome and the [GitHub CLI](https://cli.github.com/) signed in with `gh auth login`):
+
+1. Double-click `scripts/update_cookies.bat` (or run `pyw scripts/cookie_updater.pyw`).
+2. Click **Start** and log in to Buckler's Boot Camp in the Chrome window that opens.
+3. When Buckler loads, the app saves `session_cookies.json` and updates the
+   `SESSION_COOKIES` repository secret for you.
+
+The session lasts about 30 days, so run it roughly once a month.
 
 ### Scraping Commands
 ```bash
@@ -126,7 +132,8 @@ Add these secrets to your repository (Settings → Secrets):
 CFN_Scraper/
 ├── scripts/                  # Python scripts
 │   ├── scrape_cfn.py         # Main scraper
-│   ├── refresh_cookies.py    # Auth helper
+│   ├── cookie_updater.pyw    # Desktop app: log in, push cookies to GitHub
+│   ├── refresh_cookies.py    # Old automated login (blocked by Cloudflare)
 │   └── parse_json_changes.py # Discord change notifications
 ├── sf6-tracker/              # React frontend
 │   └── src/data/
