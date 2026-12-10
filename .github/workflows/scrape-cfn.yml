@@ -28,11 +28,11 @@ jobs:
       scrape_status: ${{ steps.run_scraper.outcome }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           token: ${{ secrets.GH_TOKEN }}
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: 'pip'
@@ -79,7 +79,7 @@ jobs:
           fi
       - name: Upload commit marker (if exists)
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: commit-flag
           path: committed_changes
@@ -92,18 +92,18 @@ jobs:
       refresh_status: ${{ steps.refresh.outcome }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           token: ${{ secrets.GH_TOKEN }}
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: 'pip'
       - name: Install Python dependencies
         run: pip install -r requirements.txt
       - name: Setup Chrome and ChromeDriver
-        uses: browser-actions/setup-chrome@v1
+        uses: browser-actions/setup-chrome@v2
         with:
           chrome-version: stable
       - name: Display Chrome and ChromeDriver versions
@@ -136,11 +136,11 @@ jobs:
       retry_status: ${{ steps.retry_scraper.outcome }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           token: ${{ secrets.GH_TOKEN }}
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: 'pip'
@@ -187,7 +187,7 @@ jobs:
           fi
       - name: Upload commit marker (if exists)
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: commit-flag
           path: committed_changes
@@ -198,7 +198,7 @@ jobs:
     if: always()
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
           token: ${{ secrets.GH_TOKEN }}
@@ -210,12 +210,12 @@ jobs:
           echo "Current HEAD: $(git rev-parse HEAD)"
           echo "Current HEAD~1: $(git rev-parse HEAD~1)"
       - name: Download commit flag
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: commit-flag
           path: .
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - name: Install Python dependencies for parser
@@ -246,7 +246,7 @@ jobs:
       # Upload artifacts (summary + parse output)
       # ---------------------------------------------------------
       - name: Upload summary artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: workflow-summary-${{ github.run_id }}
           retention-days: 30
