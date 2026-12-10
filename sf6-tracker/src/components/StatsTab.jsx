@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer, Cell } from 'recharts';
+import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Cell } from 'recharts';
 
 // Map rank numbers to rank names
 const getRankName = (rankUrl) => {
@@ -27,6 +27,31 @@ const getRankName = (rankUrl) => {
   if (rankNum === 42) return 'Ultimate Master';
   
   return 'Unknown';
+};
+
+// Defined outside StatsTab so React doesn't recreate it on every render
+const CustomTooltip = ({ active, payload }) => {
+  if (active && payload && payload.length) {
+    return (
+      <div className="custom-tooltip">
+        <p className="label">{`${payload[0].payload.character || payload[0].payload.rank}: ${payload[0].value}`}</p>
+      </div>
+    );
+  }
+  return null;
+};
+
+const AverageMRTooltip = ({ active, payload }) => {
+  if (active && payload && payload.length) {
+    return (
+      <div className="custom-tooltip">
+        <p className="label">{`${payload[0].payload.character}`}</p>
+        <p className="label">{`Avg MR: ${payload[0].value}`}</p>
+        <p className="label">{`Players: ${payload[0].payload.playerCount}`}</p>
+      </div>
+    );
+  }
+  return null;
 };
 
 function StatsTab({ filteredRows }) {
@@ -115,16 +140,6 @@ function StatsTab({ filteredRows }) {
     'Ultimate Master': '#FF1493'
   };
 
-  const CustomTooltip = ({ active, payload }) => {
-    if (active && payload && payload.length) {
-      return (
-        <div className="custom-tooltip">
-          <p className="label">{`${payload[0].payload.character || payload[0].payload.rank}: ${payload[0].value}`}</p>
-        </div>
-      );
-    }
-    return null;
-  };
 
   return (
     <div className="stats-container">
@@ -209,18 +224,7 @@ function StatsTab({ filteredRows }) {
                   interval={0}
                 />
                 <Tooltip
-                  content={({ active, payload }) => {
-                    if (active && payload && payload.length) {
-                      return (
-                        <div className="custom-tooltip">
-                          <p className="label">{`${payload[0].payload.character}`}</p>
-                          <p className="label">{`Avg MR: ${payload[0].value}`}</p>
-                          <p className="label">{`Players: ${payload[0].payload.playerCount}`}</p>
-                        </div>
-                      );
-                    }
-                    return null;
-                  }}
+                  content={<AverageMRTooltip />}
                 />
                 <Bar dataKey="averageMR" name="Average MR" radius={[8, 8, 0, 0]} barSize={40}>
                   {averageMRStats.stats.map((entry, index) => (

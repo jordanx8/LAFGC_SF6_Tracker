@@ -1,13 +1,41 @@
-import { useState, useEffect } from 'react';
+import { useState, useMemo } from 'react';
+
+function compareRows(a, b, key, direction) {
+  if (key === "mr") {
+    const aVal = a.hasMR ? a.mr : (a.lp || 0);
+    const bVal = b.hasMR ? b.mr : (b.lp || 0);
+    if (a.hasMR === b.hasMR) {
+      return (aVal - bVal) * direction;
+    }
+    if (direction > 0) {
+      return a.hasMR ? 1 : -1;
+    } else {
+      return a.hasMR ? -1 : 1;
+    }
+  }
+  if (key === "rank") return 0;
+  if (key === "platform") return ((a.platform || "").localeCompare(b.platform || "")) * direction;
+  if (key === "customName") {
+    // Sort by custom name if available, otherwise by CFN username
+    const aName = a.customName || a.cfnUsername;
+    const bName = b.customName || b.cfnUsername;
+    return aName.localeCompare(bName) * direction;
+  }
+  if (key === "sourcePhase") {
+    return (a.sourcePhase || "").localeCompare(b.sourcePhase || "", undefined, { numeric: true }) * direction;
+  }
+  return a[key].localeCompare(b[key]) * direction;
+}
 
 export function useFilters(allRows) {
-  const [filteredRows, setFilteredRows] = useState([]);
+  // { key, direction } of the last column header clicked, or null for the default order
+  const [sortConfig, setSortConfig] = useState(null);
   const [currentCharacterFilter, setCurrentCharacterFilter] = useState(null);
   const [mainsOnly, setMainsOnly] = useState(false);
   const [searchTerm, setSearchTerm] = useState('');
 
-  // Apply filters
-  useEffect(() => {
+  // Apply filters, then the chosen sort
+  const filteredRows = useMemo(() => {
     let filtered = [...allRows];
 
     if (mainsOnly) {
@@ -48,12 +76,16 @@ export function useFilters(allRows) {
       });
     }
 
-    setFilteredRows(filtered);
-  }, [allRows, mainsOnly, currentCharacterFilter, searchTerm]);
+    if (sortConfig) {
+      filtered.sort((a, b) => compareRows(a, b, sortConfig.key, sortConfig.direction));
+    }
+
+    return filtered;
+  }, [allRows, mainsOnly, currentCharacterFilter, searchTerm, sortConfig]);
 
   return {
     filteredRows,
-    setFilteredRows,
+    setSortConfig,
     currentCharacterFilter,
     setCurrentCharacterFilter,
     mainsOnly,

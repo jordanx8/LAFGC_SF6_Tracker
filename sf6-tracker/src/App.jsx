@@ -17,7 +17,7 @@ function App() {
   const { allRows, lastUpdated, totalPlayers, currentMode, setCurrentMode, phaseList, currentPhase, setCurrentPhase, isPeakPhaseView } = usePlayerData();
   const {
     filteredRows,
-    setFilteredRows,
+    setSortConfig,
     currentCharacterFilter,
     setCurrentCharacterFilter,
     mainsOnly,
@@ -37,34 +37,7 @@ function App() {
     const newDirection = sortDirection * -1;
     setSortDirection(newDirection);
     
-    const sorted = [...filteredRows].sort((a, b) => {
-      if (key === "mr") {
-        const aVal = a.hasMR ? a.mr : (a.lp || 0);
-        const bVal = b.hasMR ? b.mr : (b.lp || 0);
-        if (a.hasMR === b.hasMR) {
-          return (aVal - bVal) * newDirection;
-        }
-        if (newDirection > 0) {
-          return a.hasMR ? 1 : -1;
-        } else {
-          return a.hasMR ? -1 : 1;
-        }
-      }
-      if (key === "rank") return 0;
-      if (key === "platform") return ((a.platform || "").localeCompare(b.platform || "")) * newDirection;
-      if (key === "customName") {
-        // Sort by custom name if available, otherwise by CFN username
-        const aName = a.customName || a.cfnUsername;
-        const bName = b.customName || b.cfnUsername;
-        return aName.localeCompare(bName) * newDirection;
-      }
-      if (key === "sourcePhase") {
-        return (a.sourcePhase || "").localeCompare(b.sourcePhase || "", undefined, { numeric: true }) * newDirection;
-      }
-      return a[key].localeCompare(b[key]) * newDirection;
-    });
-    
-    setFilteredRows(sorted);
+    setSortConfig({ key, direction: newDirection });
   };
 
   return (

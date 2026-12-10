@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useMemo } from 'react';
 import { getRankIcon, getLPRankIcon, formatLastUpdated } from '../utils/rankUtils';
 import playersData from '../data/players.json';
 
@@ -50,7 +50,6 @@ function createPlayerNameMap() {
 
 export function usePlayerData() {
   const [rawData, setRawData] = useState(null);
-  const [allRows, setAllRows] = useState([]);
   const [lastUpdated, setLastUpdated] = useState('');
   const [totalPlayers, setTotalPlayers] = useState(0);
   const [currentMode, setCurrentMode] = useState('highest');
@@ -232,8 +231,8 @@ export function usePlayerData() {
   }, [currentPhase]);
 
   // Build rows from mode
-  useEffect(() => {
-    if (!rawData) return;
+  const allRows = useMemo(() => {
+    if (!rawData) return [];
 
     const rows = [];
     const mrKey = currentMode === "current" ? "current_mr" : "highest_mr";
@@ -364,8 +363,8 @@ export function usePlayerData() {
       }
     });
 
-    setAllRows(rows);
-  }, [rawData, currentMode, currentPhase]);
+    return rows;
+  }, [rawData, currentMode, isPeakPhaseView]);
 
   return {
     allRows,

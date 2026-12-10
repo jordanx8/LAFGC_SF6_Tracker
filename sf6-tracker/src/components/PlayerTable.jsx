@@ -12,9 +12,15 @@ function PlayerTable({ filteredRows, handleCharacterImageClick, handleSort, setS
   const currentRows = filteredRows.slice(startIndex, endIndex);
   const showPeakPhaseColumn = isPeakPhaseView;
 
-  // Reset to page 1 when filters change
-  useEffect(() => {
+  // Reset to page 1 when filters change (adjusted during render, not in an effect)
+  const [prevRowCount, setPrevRowCount] = useState(filteredRows.length);
+  if (prevRowCount !== filteredRows.length) {
+    setPrevRowCount(filteredRows.length);
     setCurrentPage(1);
+  }
+
+  // Scroll back to the top when filters change
+  useEffect(() => {
     window.scrollTo({
       top: 0,
       behavior: 'smooth'
