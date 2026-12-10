@@ -33,7 +33,8 @@
 
 ## 5. Workflows and docs
 
-- [ ] 5.1 In `scrape-cfn.yml` (`scrape` and `scrape_after_refresh`) and the scrape job of `new-player-import.yml`, remove the Chrome setup and version steps. Lower `timeout_seconds` to 600 and set `PYTHONUNBUFFERED=1`. Leave the `refresh_cookies` jobs unchanged. Verify: `workflow_dispatch` runs of both workflows succeed, and the scrape step of `scrape-cfn.yml` finishes in under 5 minutes for all players.
+- [x] 5.1 In `scrape-cfn.yml` (`scrape` and `scrape_after_refresh`) and the scrape job of `new-player-import.yml`, remove the Chrome setup and version steps. Lower `timeout_seconds` to 600 and set `PYTHONUNBUFFERED=1`. Leave the `refresh_cookies` jobs unchanged. Verify: `workflow_dispatch` runs of both workflows succeed, and the scrape step of `scrape-cfn.yml` finishes in under 5 minutes for all players.
+  - Result (2026-12-10, run 48448359449 on the branch): the scrape step passed on the first attempt. It scraped all 81 players in 51 s with no skipped players and no preserved-data warnings. The run's commit step then failed with add/add conflicts. That happens only when testing from a branch: the shallow checkout of the branch has no history shared with `main` for `git pull --rebase origin main`. Nothing was pushed. The commit path itself is unchanged and is covered by the post-merge scheduled runs (6.1). `new-player-import.yml` was not run, at the user's direction: there were no new players, so it would have stopped at its missing-IDs check.
 - [x] 5.2 Update the README's scraping usage, setup and tech-stack sections: no Chrome needed for scraping, `SCRAPE_CONCURRENCY` documented, and Selenium noted as used only for cookie refresh. Verify: the documented commands run as written locally.
 
 ## 6. Integration check
