@@ -136,9 +136,11 @@ python -m pytest
 Add these secrets to your repository (Settings → Secrets):
 
 - `SESSION_COOKIES` - CFN session cookies (JSON)
-- `CAPCOM_USERNAME` - Your Capcom ID email
-- `CAPCOM_PASSWORD` - Your Capcom ID password
 - `GH_TOKEN` - GitHub token with `repo` and `workflow` permissions
+
+GitHub Actions doesn't refresh the cookies. If a Scrape CFN Data run fails, the
+cookies have usually expired: refresh them with the desktop cookie updater (see
+[Setup Authentication](#setup-authentication)), then re-run the workflow.
 
 ## Tech Stack
 

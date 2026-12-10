@@ -84,116 +84,8 @@ jobs:
           name: commit-flag
           path: committed_changes
           if-no-files-found: ignore
-  refresh_cookies:
-    needs: scrape
-    runs-on: ubuntu-latest
-    if: needs.scrape.outputs.scrape_status == 'failure'
-    outputs:
-      refresh_status: ${{ steps.refresh.outcome }}
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v7
-        with:
-          token: ${{ secrets.GH_TOKEN }}
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: '3.11'
-          cache: 'pip'
-      - name: Install Python dependencies
-        run: pip install -r requirements.txt
-      - name: Setup Chrome and ChromeDriver
-        uses: browser-actions/setup-chrome@v2
-        with:
-          chrome-version: stable
-      - name: Display Chrome and ChromeDriver versions
-        run: |
-          google-chrome --version
-          chromedriver --version
-      - name: Refresh cookies with retry
-        id: refresh
-        continue-on-error: true
-        uses: nick-invision/retry@v4
-        with:
-          max_attempts: 5
-          retry_wait_seconds: 1800
-          timeout_seconds: 600
-          command: python scripts/refresh_cookies.py
-        env:
-          CAPCOM_USERNAME: ${{ secrets.CAPCOM_USERNAME }}
-          CAPCOM_PASSWORD: ${{ secrets.CAPCOM_PASSWORD }}
-          PLATFORM: playstation
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
-          GITHUB_REPOSITORY: ${{ github.repository }}
-          GITHUB_ACTIONS: true
-          CHROMEDRIVER_PATH: ${{ env.CHROMEDRIVER_PATH }}
-          GOOGLE_CHROME_PATH: ${{ env.GOOGLE_CHROME_PATH }}
-  scrape_after_refresh:
-    needs: refresh_cookies
-    runs-on: ubuntu-latest
-    if: needs.refresh_cookies.outputs.refresh_status == 'success'
-    outputs:
-      retry_status: ${{ steps.retry_scraper.outcome }}
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v7
-        with:
-          token: ${{ secrets.GH_TOKEN }}
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: '3.11'
-          cache: 'pip'
-      - name: Install Python dependencies
-        run: pip install -r requirements.txt
-      - name: Run scraper after refresh
-        id: retry_scraper
-        continue-on-error: true
-        uses: nick-invision/retry@v4
-        with:
-          max_attempts: 5
-          timeout_seconds: 600
-          command: |
-            CMD="python scripts/scrape_cfn.py"
-            if [ -n "${{ github.event.inputs.player_ids }}" ]; then
-              CMD="$CMD ${{ github.event.inputs.player_ids }}"
-            fi
-            if [ -n "${{ github.event.inputs.phase }}" ]; then
-              CMD="$CMD --phase ${{ github.event.inputs.phase }}"
-            fi
-            echo "Running after refresh: $CMD"
-            $CMD
-        env:
-          SESSION_COOKIES: ${{ secrets.SESSION_COOKIES }}
-          PYTHONUNBUFFERED: '1'
-      - name: Configure Git
-        if: steps.retry_scraper.outcome == 'success'
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-      - name: Commit and push changes
-        id: commit_retry
-        if: steps.retry_scraper.outcome == 'success'
-        run: |
-          git add sf6-tracker/src/data/phase_*.json
-          if git diff --staged --quiet; then
-            echo "No changes to commit"
-          else
-            echo "Changes detected; committing."
-            git commit -m "Update CFN data"
-            git pull --rebase origin main || git pull --no-rebase origin main
-            git push
-            touch committed_changes
-          fi
-      - name: Upload commit marker (if exists)
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: commit-flag
-          path: committed_changes
-          if-no-files-found: ignore
   final_status:
-    needs: [scrape, refresh_cookies, scrape_after_refresh]
+    needs: [scrape]
     runs-on: ubuntu-latest
     if: always()
     steps:
@@ -254,34 +146,18 @@ jobs:
             summary.json
             json_changes_summary.txt
       # ---------------------------------------------------------
-      # Final status logic (unchanged)
+      # Final status logic: fail the run when the scraper failed
       # ---------------------------------------------------------
       - name: Final workflow status decision
+        if: always()
         run: |
           echo "=== Workflow Results ==="
-          echo "Initial Scrape: ${{ needs.scrape.result }}"
-          echo "Cookie Refresh: ${{ needs.refresh_cookies.result }}"
-          echo "Retry Scrape: ${{ needs.scrape_after_refresh.result }}"
+          echo "Scrape: ${{ needs.scrape.outputs.scrape_status }}"
           echo ""
-          if [ "${{ needs.scrape.result }}" = "success" ]; then
-            echo "✅ Initial scrape succeeded."
+          if [ "${{ needs.scrape.outputs.scrape_status }}" = "success" ]; then
+            echo "✅ Scrape succeeded."
             exit 0
           fi
-          if [ "${{ needs.refresh_cookies.result }}" = "success" ] && [ "${{ needs.scrape_after_refresh.result }}" = "success" ]; then
-            echo "✅ Recovery process succeeded (refresh + retry)."
-            exit 0
-          fi
-          if [ "${{ needs.scrape.result }}" = "failure" ] && [ "${{ needs.refresh_cookies.result }}" = "skipped" ]; then
-            echo "❌ Initial scrape failed and no recovery attempted."
-            exit 1
-          fi
-          if [ "${{ needs.refresh_cookies.result }}" = "failure" ]; then
-            echo "❌ Cookie refresh failed."
-            exit 1
-          fi
-          if [ "${{ needs.scrape_after_refresh.result }}" = "failure" ]; then
-            echo "❌ Retry scrape after refresh failed."
-            exit 1
-          fi
-          echo "⚠️ Unexpected workflow state."
+          echo "❌ Scrape failed. The session cookies may have expired."
+          echo "Refresh them with the desktop cookie updater (scripts/update_cookies.bat), then re-run this workflow."
           exit 1
