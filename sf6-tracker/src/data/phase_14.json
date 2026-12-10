@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T19:31:18.767175-06:00",
+  "last_updated": "2026-12-09T20:25:15.687900-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -1359,6 +1359,10 @@
         {
           "name": "TERRY",
           "lp": 169741
+        },
+        {
+          "name": "KEN",
+          "lp": 17083
         }
       ],
       "current_mr": [
