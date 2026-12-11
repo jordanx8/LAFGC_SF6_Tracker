@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T19:41:49.812807-06:00",
+  "last_updated": "2026-12-10T23:18:53.525295-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -277,13 +277,13 @@
       "lp": [
         {
           "name": "ELENA",
-          "lp": 217122
+          "lp": 220365
         }
       ],
       "current_mr": [
         {
           "name": "ELENA",
-          "mr": 1552
+          "mr": 1617
         }
       ],
       "highest_mr": [
@@ -1305,6 +1305,10 @@
         {
           "name": "A.K.I.",
           "lp": 25000
+        },
+        {
+          "name": "INGRID",
+          "lp": 22856
         }
       ],
       "current_mr": [
