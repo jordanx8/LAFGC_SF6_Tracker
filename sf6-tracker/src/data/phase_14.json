@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T23:08:22.200433-06:00",
+  "last_updated": "2026-12-12T21:56:49.092461-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -40,9 +40,24 @@
     "4092075827": {
       "username": "ReTr0",
       "platform": "https://www.streetfighter.com/6/buckler/assets/images/common/icon_playstation.png",
-      "lp": [],
-      "current_mr": [],
-      "highest_mr": []
+      "lp": [
+        {
+          "name": "KEN",
+          "lp": 377570
+        }
+      ],
+      "current_mr": [
+        {
+          "name": "KEN",
+          "mr": 1591
+        }
+      ],
+      "highest_mr": [
+        {
+          "name": "KEN",
+          "mr": 1591
+        }
+      ]
     },
     "2676582290": {
       "username": "Jshyne",
@@ -83,11 +98,11 @@
         },
         {
           "name": "LUKE",
-          "lp": 34176
+          "lp": 34070
         },
         {
           "name": "CHUN-LI",
-          "lp": 22985
+          "lp": 23040
         },
         {
           "name": "RYU",
@@ -95,14 +110,14 @@
         },
         {
           "name": "MANON",
-          "lp": 20551
-        },
-        {
-          "name": "BLANKA",
-          "lp": 18960
+          "lp": 20522
         },
         {
           "name": "AKUMA",
+          "lp": 19000
+        },
+        {
+          "name": "BLANKA",
           "lp": 18960
         },
         {
@@ -117,7 +132,7 @@
         },
         {
           "name": "LUKE",
-          "mr": 1361
+          "mr": 1334
         }
       ],
       "highest_mr": [
@@ -243,7 +258,7 @@
       "lp": [
         {
           "name": "M. BISON",
-          "lp": 84549
+          "lp": 88039
         },
         {
           "name": "ARJUN",
@@ -253,7 +268,7 @@
       "current_mr": [
         {
           "name": "M. BISON",
-          "mr": 1604
+          "mr": 1631
         },
         {
           "name": "ARJUN",
@@ -263,7 +278,7 @@
       "highest_mr": [
         {
           "name": "M. BISON",
-          "mr": 1624
+          "mr": 1657
         },
         {
           "name": "ARJUN",
@@ -277,13 +292,13 @@
       "lp": [
         {
           "name": "ELENA",
-          "lp": 220365
+          "lp": 222929
         }
       ],
       "current_mr": [
         {
           "name": "ELENA",
-          "mr": 1617
+          "mr": 1616
         }
       ],
       "highest_mr": [
@@ -644,7 +659,7 @@
       "lp": [
         {
           "name": "MARISA",
-          "lp": 225523
+          "lp": 225493
         },
         {
           "name": "ZANGIEF",
@@ -654,7 +669,7 @@
       "current_mr": [
         {
           "name": "MARISA",
-          "mr": 1569
+          "mr": 1562
         }
       ],
       "highest_mr": [
@@ -959,13 +974,13 @@
         },
         {
           "name": "M. BISON",
-          "lp": 50237
+          "lp": 50157
         }
       ],
       "current_mr": [
         {
           "name": "M. BISON",
-          "mr": 1479
+          "mr": 1470
         },
         {
           "name": "JP",
@@ -1215,7 +1230,7 @@
         },
         {
           "name": "YASMINE",
-          "lp": 211338
+          "lp": 212978
         },
         {
           "name": "AKUMA",
@@ -1233,7 +1248,7 @@
       "current_mr": [
         {
           "name": "YASMINE",
-          "mr": 1906
+          "mr": 1916
         },
         {
           "name": "KIMBERLY",
@@ -1366,7 +1381,7 @@
       "lp": [
         {
           "name": "TERRY",
-          "lp": 173101
+          "lp": 173941
         },
         {
           "name": "KEN",
@@ -1376,7 +1391,7 @@
       "current_mr": [
         {
           "name": "TERRY",
-          "mr": 1712
+          "mr": 1706
         },
         {
           "name": "KEN",
