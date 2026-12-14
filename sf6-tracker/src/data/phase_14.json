@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T21:56:49.092461-06:00",
+  "last_updated": "2026-12-13T21:17:13.783216-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -94,7 +94,7 @@
       "lp": [
         {
           "name": "ZANGIEF",
-          "lp": 89056
+          "lp": 89026
         },
         {
           "name": "LUKE",
@@ -128,7 +128,7 @@
       "current_mr": [
         {
           "name": "ZANGIEF",
-          "mr": 1513
+          "mr": 1506
         },
         {
           "name": "LUKE",
@@ -292,13 +292,13 @@
       "lp": [
         {
           "name": "ELENA",
-          "lp": 222929
+          "lp": 225019
         }
       ],
       "current_mr": [
         {
           "name": "ELENA",
-          "mr": 1616
+          "mr": 1612
         }
       ],
       "highest_mr": [
@@ -659,7 +659,7 @@
       "lp": [
         {
           "name": "MARISA",
-          "lp": 225493
+          "lp": 225503
         },
         {
           "name": "ZANGIEF",
@@ -669,7 +669,7 @@
       "current_mr": [
         {
           "name": "MARISA",
-          "mr": 1562
+          "mr": 1546
         }
       ],
       "highest_mr": [
@@ -858,7 +858,7 @@
       "lp": [
         {
           "name": "CHUN-LI",
-          "lp": 247341
+          "lp": 247391
         },
         {
           "name": "INGRID",
@@ -868,7 +868,7 @@
       "current_mr": [
         {
           "name": "CHUN-LI",
-          "mr": 1552
+          "mr": 1515
         },
         {
           "name": "INGRID",
@@ -974,13 +974,13 @@
         },
         {
           "name": "M. BISON",
-          "lp": 50157
+          "lp": 50507
         }
       ],
       "current_mr": [
         {
           "name": "M. BISON",
-          "mr": 1470
+          "mr": 1456
         },
         {
           "name": "JP",
@@ -1243,6 +1243,10 @@
         {
           "name": "ARJUN",
           "lp": 26789
+        },
+        {
+          "name": "C. VIPER",
+          "lp": 22477
         }
       ],
       "current_mr": [
