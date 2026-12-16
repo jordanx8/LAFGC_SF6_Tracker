@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T23:35:26.479531-06:00",
+  "last_updated": "2026-12-16T14:47:56.268999-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -890,7 +890,7 @@
       "lp": [
         {
           "name": "CHUN-LI",
-          "lp": 247411
+          "lp": 248241
         },
         {
           "name": "INGRID",
@@ -899,12 +899,12 @@
       ],
       "current_mr": [
         {
-          "name": "INGRID",
-          "mr": 1479
+          "name": "CHUN-LI",
+          "mr": 1525
         },
         {
-          "name": "CHUN-LI",
-          "mr": 1453
+          "name": "INGRID",
+          "mr": 1479
         }
       ],
       "highest_mr": [
@@ -924,13 +924,13 @@
       "lp": [
         {
           "name": "INGRID",
-          "lp": 59565
+          "lp": 59835
         }
       ],
       "current_mr": [
         {
           "name": "INGRID",
-          "mr": 1446
+          "mr": 1374
         }
       ],
       "highest_mr": [
@@ -1335,11 +1335,26 @@
       ]
     },
     "3971589163": {
-      "username": "geauxmez",
+      "username": "g0mez",
       "platform": "https://www.streetfighter.com/6/buckler/assets/images/common/icon_playstation.png",
-      "lp": [],
-      "current_mr": [],
-      "highest_mr": []
+      "lp": [
+        {
+          "name": "ARJUN",
+          "lp": 25069
+        }
+      ],
+      "current_mr": [
+        {
+          "name": "ARJUN",
+          "mr": 1485
+        }
+      ],
+      "highest_mr": [
+        {
+          "name": "ARJUN",
+          "mr": 1498
+        }
+      ]
     },
     "2158200634": {
       "username": "MenatWhen",
