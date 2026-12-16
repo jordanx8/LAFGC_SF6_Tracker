@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T03:30:45.849416-06:00",
+  "last_updated": "2026-12-15T23:35:26.479531-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -118,7 +118,7 @@
         },
         {
           "name": "LUKE",
-          "lp": 34070
+          "lp": 35576
         },
         {
           "name": "CHUN-LI",
@@ -152,7 +152,7 @@
         },
         {
           "name": "LUKE",
-          "mr": 1334
+          "mr": 1325
         }
       ],
       "highest_mr": [
@@ -341,19 +341,23 @@
       "lp": [
         {
           "name": "AKUMA",
-          "lp": 285963
+          "lp": 286583
         },
         {
           "name": "LUKE",
-          "lp": 257068
+          "lp": 258268
         },
         {
           "name": "RYU",
           "lp": 132717
         },
         {
+          "name": "KEN",
+          "lp": 105712
+        },
+        {
           "name": "INGRID",
-          "lp": 67937
+          "lp": 72563
         },
         {
           "name": "CAMMY",
@@ -371,15 +375,23 @@
       "current_mr": [
         {
           "name": "LUKE",
-          "mr": 1547
+          "mr": 1578
+        },
+        {
+          "name": "AKUMA",
+          "mr": 1538
         },
         {
           "name": "RYU",
           "mr": 1500
         },
         {
-          "name": "AKUMA",
+          "name": "INGRID",
           "mr": 1500
+        },
+        {
+          "name": "KEN",
+          "mr": 1493
         },
         {
           "name": "MAI",
@@ -390,10 +402,6 @@
           "mr": 1492
         },
         {
-          "name": "INGRID",
-          "mr": 1436
-        },
-        {
           "name": "CAMMY",
           "mr": 1432
         }
@@ -401,11 +409,11 @@
       "highest_mr": [
         {
           "name": "AKUMA",
-          "mr": 1518
+          "mr": 1572
         },
         {
           "name": "LUKE",
-          "mr": 1584
+          "mr": 1586
         },
         {
           "name": "INGRID",
@@ -422,6 +430,10 @@
         {
           "name": "YASMINE",
           "mr": 1492
+        },
+        {
+          "name": "KEN",
+          "mr": 1544
         }
       ]
     },
@@ -878,7 +890,7 @@
       "lp": [
         {
           "name": "CHUN-LI",
-          "lp": 247471
+          "lp": 247411
         },
         {
           "name": "INGRID",
@@ -887,12 +899,12 @@
       ],
       "current_mr": [
         {
-          "name": "CHUN-LI",
-          "mr": 1489
-        },
-        {
           "name": "INGRID",
           "mr": 1479
+        },
+        {
+          "name": "CHUN-LI",
+          "mr": 1453
         }
       ],
       "highest_mr": [
