@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T11:39:57.836210-06:00",
+  "last_updated": "2026-12-17T21:58:42.281268-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -7,13 +7,13 @@
       "lp": [
         {
           "name": "AKUMA",
-          "lp": 374882
+          "lp": 375362
         }
       ],
       "current_mr": [
         {
           "name": "AKUMA",
-          "mr": 1671
+          "mr": 1669
         }
       ],
       "highest_mr": [
@@ -580,7 +580,7 @@
       "lp": [
         {
           "name": "ED",
-          "lp": 352770
+          "lp": 352830
         },
         {
           "name": "A.K.I.",
@@ -618,7 +618,7 @@
       "current_mr": [
         {
           "name": "ED",
-          "mr": 1662
+          "mr": 1667
         },
         {
           "name": "INGRID",
@@ -924,13 +924,17 @@
       "lp": [
         {
           "name": "INGRID",
-          "lp": 59835
+          "lp": 61160
+        },
+        {
+          "name": "JAMIE",
+          "lp": 19056
         }
       ],
       "current_mr": [
         {
           "name": "INGRID",
-          "mr": 1374
+          "mr": 1401
         }
       ],
       "highest_mr": [
@@ -1262,7 +1266,7 @@
         },
         {
           "name": "YASMINE",
-          "lp": 213828
+          "lp": 215708
         },
         {
           "name": "AKUMA",
@@ -1284,7 +1288,7 @@
       "current_mr": [
         {
           "name": "YASMINE",
-          "mr": 1904
+          "mr": 1866
         },
         {
           "name": "KIMBERLY",
@@ -1335,24 +1339,36 @@
       ]
     },
     "3971589163": {
-      "username": "g0mez",
+      "username": "????",
       "platform": "https://www.streetfighter.com/6/buckler/assets/images/common/icon_playstation.png",
       "lp": [
         {
+          "name": "KIMBERLY",
+          "lp": 32658
+        },
+        {
           "name": "ARJUN",
-          "lp": 28459
+          "lp": 25859
         }
       ],
       "current_mr": [
         {
+          "name": "KIMBERLY",
+          "mr": 1358
+        },
+        {
           "name": "ARJUN",
-          "mr": 1516
+          "mr": 1079
         }
       ],
       "highest_mr": [
         {
           "name": "ARJUN",
           "mr": 1531
+        },
+        {
+          "name": "KIMBERLY",
+          "mr": 1438
         }
       ]
     },
@@ -1440,7 +1456,7 @@
       "lp": [
         {
           "name": "TERRY",
-          "lp": 174451
+          "lp": 176291
         },
         {
           "name": "KEN",
@@ -1450,7 +1466,7 @@
       "current_mr": [
         {
           "name": "TERRY",
-          "mr": 1680
+          "mr": 1712
         },
         {
           "name": "KEN",
