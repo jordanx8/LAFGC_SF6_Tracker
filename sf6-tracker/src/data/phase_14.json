@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T21:58:42.281268-06:00",
+  "last_updated": "2026-12-18T11:24:48.111003-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -580,7 +580,7 @@
       "lp": [
         {
           "name": "ED",
-          "lp": 352830
+          "lp": 352850
         },
         {
           "name": "A.K.I.",
@@ -618,7 +618,7 @@
       "current_mr": [
         {
           "name": "ED",
-          "mr": 1667
+          "mr": 1659
         },
         {
           "name": "INGRID",
@@ -845,9 +845,24 @@
     "1767029401": {
       "username": "LearninHitBox",
       "platform": "https://www.streetfighter.com/6/buckler/assets/images/common/icon_cross.png",
-      "lp": [],
-      "current_mr": [],
-      "highest_mr": []
+      "lp": [
+        {
+          "name": "INGRID",
+          "lp": 85324
+        }
+      ],
+      "current_mr": [
+        {
+          "name": "INGRID",
+          "mr": 1466
+        }
+      ],
+      "highest_mr": [
+        {
+          "name": "INGRID",
+          "mr": 1509
+        }
+      ]
     },
     "3641908445": {
       "username": "Todaro24",
@@ -890,7 +905,7 @@
       "lp": [
         {
           "name": "CHUN-LI",
-          "lp": 248241
+          "lp": 248304
         },
         {
           "name": "INGRID",
@@ -900,7 +915,7 @@
       "current_mr": [
         {
           "name": "CHUN-LI",
-          "mr": 1525
+          "mr": 1533
         },
         {
           "name": "INGRID",
@@ -1339,26 +1354,34 @@
       ]
     },
     "3971589163": {
-      "username": "????",
+      "username": "g0mez",
       "platform": "https://www.streetfighter.com/6/buckler/assets/images/common/icon_playstation.png",
       "lp": [
         {
           "name": "KIMBERLY",
-          "lp": 32658
+          "lp": 31938
         },
         {
           "name": "ARJUN",
-          "lp": 25859
+          "lp": 26248
+        },
+        {
+          "name": "A.K.I.",
+          "lp": 25595
         }
       ],
       "current_mr": [
         {
-          "name": "KIMBERLY",
-          "mr": 1358
+          "name": "ARJUN",
+          "mr": 1133
         },
         {
-          "name": "ARJUN",
-          "mr": 1079
+          "name": "KIMBERLY",
+          "mr": 1104
+        },
+        {
+          "name": "A.K.I.",
+          "mr": 1023
         }
       ],
       "highest_mr": [
@@ -1369,6 +1392,10 @@
         {
           "name": "KIMBERLY",
           "mr": 1438
+        },
+        {
+          "name": "A.K.I.",
+          "mr": 1381
         }
       ]
     },
