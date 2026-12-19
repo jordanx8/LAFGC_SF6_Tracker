@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T11:24:48.111003-06:00",
+  "last_updated": "2026-12-18T21:54:38.691302-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -7,19 +7,19 @@
       "lp": [
         {
           "name": "AKUMA",
-          "lp": 375362
+          "lp": 375472
         }
       ],
       "current_mr": [
         {
           "name": "AKUMA",
-          "mr": 1669
+          "mr": 1625
         }
       ],
       "highest_mr": [
         {
           "name": "AKUMA",
-          "mr": 1671
+          "mr": 1673
         }
       ]
     },
@@ -118,7 +118,7 @@
         },
         {
           "name": "LUKE",
-          "lp": 35576
+          "lp": 35706
         },
         {
           "name": "CHUN-LI",
@@ -152,7 +152,7 @@
         },
         {
           "name": "LUKE",
-          "mr": 1325
+          "mr": 1311
         }
       ],
       "highest_mr": [
@@ -312,13 +312,13 @@
       "lp": [
         {
           "name": "ELENA",
-          "lp": 226999
+          "lp": 226959
         }
       ],
       "current_mr": [
         {
           "name": "ELENA",
-          "mr": 1609
+          "mr": 1588
         }
       ],
       "highest_mr": [
@@ -580,7 +580,7 @@
       "lp": [
         {
           "name": "ED",
-          "lp": 352850
+          "lp": 353030
         },
         {
           "name": "A.K.I.",
@@ -618,7 +618,7 @@
       "current_mr": [
         {
           "name": "ED",
-          "mr": 1659
+          "mr": 1617
         },
         {
           "name": "INGRID",
@@ -905,7 +905,7 @@
       "lp": [
         {
           "name": "CHUN-LI",
-          "lp": 248304
+          "lp": 251994
         },
         {
           "name": "INGRID",
@@ -915,7 +915,7 @@
       "current_mr": [
         {
           "name": "CHUN-LI",
-          "mr": 1533
+          "mr": 1618
         },
         {
           "name": "INGRID",
@@ -1021,21 +1021,21 @@
       "lp": [
         {
           "name": "JP",
-          "lp": 97765
+          "lp": 97655
         },
         {
           "name": "M. BISON",
-          "lp": 50507
+          "lp": 50467
         }
       ],
       "current_mr": [
         {
           "name": "M. BISON",
-          "mr": 1456
+          "mr": 1449
         },
         {
           "name": "JP",
-          "mr": 1444
+          "mr": 1424
         }
       ],
       "highest_mr": [
