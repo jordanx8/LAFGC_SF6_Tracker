@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T14:49:10.347782-06:00",
+  "last_updated": "2026-12-21T23:37:24.868732-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -118,7 +118,7 @@
         },
         {
           "name": "LUKE",
-          "lp": 36436
+          "lp": 37396
         },
         {
           "name": "CHUN-LI",
@@ -152,7 +152,7 @@
         },
         {
           "name": "LUKE",
-          "mr": 1320
+          "mr": 1344
         }
       ],
       "highest_mr": [
@@ -273,7 +273,7 @@
       ]
     },
     "3712192677": {
-      "username": "Mr Hazmat",
+      "username": "Fahfos",
       "platform": "https://www.streetfighter.com/6/buckler/assets/images/common/icon_cross.png",
       "lp": [
         {
@@ -312,13 +312,13 @@
       "lp": [
         {
           "name": "ELENA",
-          "lp": 230963
+          "lp": 232771
         }
       ],
       "current_mr": [
         {
           "name": "ELENA",
-          "mr": 1575
+          "mr": 1612
         }
       ],
       "highest_mr": [
@@ -580,7 +580,7 @@
       "lp": [
         {
           "name": "ED",
-          "lp": 355160
+          "lp": 355400
         },
         {
           "name": "A.K.I.",
@@ -618,7 +618,7 @@
       "current_mr": [
         {
           "name": "ED",
-          "mr": 1721
+          "mr": 1724
         },
         {
           "name": "GUILE",
@@ -772,13 +772,13 @@
       "lp": [
         {
           "name": "RYU",
-          "lp": 313640
+          "lp": 313590
         }
       ],
       "current_mr": [
         {
           "name": "RYU",
-          "mr": 1568
+          "mr": 1542
         }
       ],
       "highest_mr": [
@@ -1321,7 +1321,7 @@
         },
         {
           "name": "YASMINE",
-          "lp": 223008
+          "lp": 227384
         },
         {
           "name": "AKUMA",
@@ -1342,12 +1342,12 @@
       ],
       "current_mr": [
         {
-          "name": "KIMBERLY",
-          "mr": 1857
+          "name": "YASMINE",
+          "mr": 1863
         },
         {
-          "name": "YASMINE",
-          "mr": 1844
+          "name": "KIMBERLY",
+          "mr": 1857
         },
         {
           "name": "RYU",
@@ -1523,7 +1523,7 @@
       "lp": [
         {
           "name": "TERRY",
-          "lp": 176291
+          "lp": 177081
         },
         {
           "name": "KEN",
@@ -1533,7 +1533,7 @@
       "current_mr": [
         {
           "name": "TERRY",
-          "mr": 1712
+          "mr": 1714
         },
         {
           "name": "KEN",
@@ -1543,7 +1543,7 @@
       "highest_mr": [
         {
           "name": "TERRY",
-          "mr": 1741
+          "mr": 1746
         }
       ]
     }
