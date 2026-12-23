@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T12:46:42.615542-06:00",
+  "last_updated": "2026-12-22T22:50:44.214959-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -114,31 +114,31 @@
       "lp": [
         {
           "name": "ZANGIEF",
-          "lp": 89726
+          "lp": 89815
         },
         {
           "name": "LUKE",
-          "lp": 37396
+          "lp": 39596
         },
         {
           "name": "CHUN-LI",
-          "lp": 23040
+          "lp": 23150
         },
         {
           "name": "RYU",
-          "lp": 21698
+          "lp": 21658
         },
         {
           "name": "MANON",
           "lp": 20522
         },
         {
-          "name": "AKUMA",
-          "lp": 19000
-        },
-        {
           "name": "BLANKA",
           "lp": 18960
+        },
+        {
+          "name": "AKUMA",
+          "lp": 18915
         },
         {
           "name": "KIMBERLY",
@@ -148,11 +148,11 @@
       "current_mr": [
         {
           "name": "ZANGIEF",
-          "mr": 1488
+          "mr": 1432
         },
         {
           "name": "LUKE",
-          "mr": 1344
+          "mr": 1399
         }
       ],
       "highest_mr": [
@@ -278,7 +278,7 @@
       "lp": [
         {
           "name": "M. BISON",
-          "lp": 89589
+          "lp": 91569
         },
         {
           "name": "ARJUN",
@@ -288,7 +288,7 @@
       "current_mr": [
         {
           "name": "M. BISON",
-          "mr": 1641
+          "mr": 1684
         },
         {
           "name": "ARJUN",
@@ -298,7 +298,7 @@
       "highest_mr": [
         {
           "name": "M. BISON",
-          "mr": 1657
+          "mr": 1684
         },
         {
           "name": "ARJUN",
@@ -580,7 +580,7 @@
       "lp": [
         {
           "name": "ED",
-          "lp": 355400
+          "lp": 356920
         },
         {
           "name": "A.K.I.",
@@ -618,7 +618,7 @@
       "current_mr": [
         {
           "name": "ED",
-          "mr": 1724
+          "mr": 1727
         },
         {
           "name": "GUILE",
@@ -695,7 +695,7 @@
       "lp": [
         {
           "name": "MARISA",
-          "lp": 225503
+          "lp": 225563
         },
         {
           "name": "ZANGIEF",
@@ -705,7 +705,7 @@
       "current_mr": [
         {
           "name": "MARISA",
-          "mr": 1546
+          "mr": 1543
         }
       ],
       "highest_mr": [
@@ -772,19 +772,19 @@
       "lp": [
         {
           "name": "RYU",
-          "lp": 314010
+          "lp": 314880
         }
       ],
       "current_mr": [
         {
           "name": "RYU",
-          "mr": 1512
+          "mr": 1595
         }
       ],
       "highest_mr": [
         {
           "name": "RYU",
-          "mr": 1597
+          "mr": 1617
         }
       ]
     },
