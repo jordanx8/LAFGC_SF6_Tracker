@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T22:50:44.214959-06:00",
+  "last_updated": "2026-12-23T12:40:35.929273-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -502,9 +502,28 @@
     "3940799303": {
       "username": "2XKO Refugee",
       "platform": "https://www.streetfighter.com/6/buckler/assets/images/common/icon_playstation.png",
-      "lp": [],
-      "current_mr": [],
-      "highest_mr": []
+      "lp": [
+        {
+          "name": "ZANGIEF",
+          "lp": 30866
+        },
+        {
+          "name": "C. VIPER",
+          "lp": 23760
+        }
+      ],
+      "current_mr": [
+        {
+          "name": "ZANGIEF",
+          "mr": 1509
+        }
+      ],
+      "highest_mr": [
+        {
+          "name": "ZANGIEF",
+          "mr": 1523
+        }
+      ]
     },
     "2758058725": {
       "username": "glumbomaxxing",
@@ -909,7 +928,7 @@
       "lp": [
         {
           "name": "CHUN-LI",
-          "lp": 253864
+          "lp": 253824
         },
         {
           "name": "INGRID",
@@ -919,7 +938,7 @@
       "current_mr": [
         {
           "name": "CHUN-LI",
-          "mr": 1561
+          "mr": 1537
         },
         {
           "name": "INGRID",
