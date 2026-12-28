@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T11:48:11.740431-06:00",
+  "last_updated": "2026-12-27T22:51:20.044583-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -714,7 +714,7 @@
       "lp": [
         {
           "name": "MARISA",
-          "lp": 225563
+          "lp": 226413
         },
         {
           "name": "ZANGIEF",
@@ -724,13 +724,13 @@
       "current_mr": [
         {
           "name": "MARISA",
-          "mr": 1543
+          "mr": 1583
         }
       ],
       "highest_mr": [
         {
           "name": "MARISA",
-          "mr": 1581
+          "mr": 1591
         }
       ]
     },
@@ -791,13 +791,13 @@
       "lp": [
         {
           "name": "RYU",
-          "lp": 316820
+          "lp": 317310
         }
       ],
       "current_mr": [
         {
           "name": "RYU",
-          "mr": 1567
+          "mr": 1538
         }
       ],
       "highest_mr": [
@@ -1542,7 +1542,7 @@
       "lp": [
         {
           "name": "TERRY",
-          "lp": 177081
+          "lp": 178271
         },
         {
           "name": "KEN",
@@ -1552,7 +1552,7 @@
       "current_mr": [
         {
           "name": "TERRY",
-          "mr": 1714
+          "mr": 1733
         },
         {
           "name": "KEN",
