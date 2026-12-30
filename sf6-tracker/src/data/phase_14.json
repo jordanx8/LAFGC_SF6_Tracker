@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T13:38:26.525024-06:00",
+  "last_updated": "2026-12-29T22:59:44.109030-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -114,7 +114,7 @@
       "lp": [
         {
           "name": "ZANGIEF",
-          "lp": 89815
+          "lp": 90812
         },
         {
           "name": "LUKE",
@@ -148,7 +148,7 @@
       "current_mr": [
         {
           "name": "ZANGIEF",
-          "mr": 1432
+          "mr": 1436
         },
         {
           "name": "LUKE",
@@ -256,19 +256,19 @@
       "lp": [
         {
           "name": "KEN",
-          "lp": 258359
+          "lp": 258859
         }
       ],
       "current_mr": [
         {
           "name": "KEN",
-          "mr": 1932
+          "mr": 1950
         }
       ],
       "highest_mr": [
         {
           "name": "KEN",
-          "mr": 1936
+          "mr": 1950
         }
       ]
     },
@@ -714,7 +714,7 @@
       "lp": [
         {
           "name": "MARISA",
-          "lp": 227423
+          "lp": 227643
         },
         {
           "name": "ZANGIEF",
@@ -724,7 +724,7 @@
       "current_mr": [
         {
           "name": "MARISA",
-          "mr": 1576
+          "mr": 1605
         }
       ],
       "highest_mr": [
@@ -928,7 +928,7 @@
       "lp": [
         {
           "name": "CHUN-LI",
-          "lp": 254154
+          "lp": 254814
         },
         {
           "name": "INGRID",
@@ -938,7 +938,7 @@
       "current_mr": [
         {
           "name": "CHUN-LI",
-          "mr": 1555
+          "mr": 1578
         },
         {
           "name": "INGRID",
@@ -1048,7 +1048,7 @@
         },
         {
           "name": "M. BISON",
-          "lp": 50197
+          "lp": 50587
         }
       ],
       "current_mr": [
@@ -1058,7 +1058,7 @@
         },
         {
           "name": "M. BISON",
-          "mr": 1408
+          "mr": 1399
         }
       ],
       "highest_mr": [
@@ -1292,13 +1292,13 @@
       "lp": [
         {
           "name": "KEN",
-          "lp": 94168
+          "lp": 94378
         }
       ],
       "current_mr": [
         {
           "name": "KEN",
-          "mr": 1399
+          "mr": 1403
         }
       ],
       "highest_mr": [
