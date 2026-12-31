@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T13:03:36.295043-06:00",
+  "last_updated": "2026-12-30T23:02:45.125269-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -278,7 +278,7 @@
       "lp": [
         {
           "name": "M. BISON",
-          "lp": 97125
+          "lp": 99305
         },
         {
           "name": "ARJUN",
@@ -288,7 +288,7 @@
       "current_mr": [
         {
           "name": "M. BISON",
-          "mr": 1701
+          "mr": 1744
         },
         {
           "name": "ARJUN",
@@ -440,9 +440,24 @@
     "1908970362": {
       "username": "Nick",
       "platform": "https://www.streetfighter.com/6/buckler/assets/images/common/icon_cross.png",
-      "lp": [],
-      "current_mr": [],
-      "highest_mr": []
+      "lp": [
+        {
+          "name": "TERRY",
+          "lp": 173974
+        }
+      ],
+      "current_mr": [
+        {
+          "name": "TERRY",
+          "mr": 1581
+        }
+      ],
+      "highest_mr": [
+        {
+          "name": "TERRY",
+          "mr": 1581
+        }
+      ]
     },
     "3627616704": {
       "username": "Lright",
@@ -462,6 +477,10 @@
         {
           "name": "LUKE",
           "lp": 95252
+        },
+        {
+          "name": "C. VIPER",
+          "lp": 25260
         }
       ],
       "current_mr": [
@@ -472,6 +491,10 @@
         {
           "name": "LUKE",
           "mr": 1519
+        },
+        {
+          "name": "C. VIPER",
+          "mr": 1450
         }
       ],
       "highest_mr": [
@@ -482,6 +505,10 @@
         {
           "name": "LUKE",
           "mr": 1551
+        },
+        {
+          "name": "C. VIPER",
+          "mr": 1500
         }
       ]
     },
@@ -599,7 +626,7 @@
       "lp": [
         {
           "name": "ED",
-          "lp": 358851
+          "lp": 359177
         },
         {
           "name": "A.K.I.",
@@ -637,7 +664,7 @@
       "current_mr": [
         {
           "name": "ED",
-          "mr": 1624
+          "mr": 1604
         },
         {
           "name": "GUILE",
