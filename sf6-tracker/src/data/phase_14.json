@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T23:02:45.125269-06:00",
+  "last_updated": "2026-12-31T13:31:33.939821-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -7,13 +7,13 @@
       "lp": [
         {
           "name": "AKUMA",
-          "lp": 375955
+          "lp": 376005
         }
       ],
       "current_mr": [
         {
           "name": "AKUMA",
-          "mr": 1612
+          "mr": 1621
         }
       ],
       "highest_mr": [
@@ -43,7 +43,7 @@
       "lp": [
         {
           "name": "KEN",
-          "lp": 377800
+          "lp": 377920
         },
         {
           "name": "AKUMA",
@@ -51,17 +51,17 @@
         },
         {
           "name": "ALEX",
-          "lp": 36195
+          "lp": 36115
         }
       ],
       "current_mr": [
         {
           "name": "KEN",
-          "mr": 1610
+          "mr": 1626
         },
         {
           "name": "ALEX",
-          "mr": 1510
+          "mr": 1503
         },
         {
           "name": "AKUMA",
@@ -71,7 +71,7 @@
       "highest_mr": [
         {
           "name": "KEN",
-          "mr": 1615
+          "mr": 1634
         },
         {
           "name": "ALEX",
@@ -278,7 +278,7 @@
       "lp": [
         {
           "name": "M. BISON",
-          "lp": 99305
+          "lp": 100383
         },
         {
           "name": "ARJUN",
@@ -288,7 +288,7 @@
       "current_mr": [
         {
           "name": "M. BISON",
-          "mr": 1744
+          "mr": 1763
         },
         {
           "name": "ARJUN",
@@ -298,7 +298,7 @@
       "highest_mr": [
         {
           "name": "M. BISON",
-          "mr": 1748
+          "mr": 1763
         },
         {
           "name": "ARJUN",
@@ -515,8 +515,18 @@
     "1677027110": {
       "username": "Co-op",
       "platform": "https://www.streetfighter.com/6/buckler/assets/images/common/icon_playstation.png",
-      "lp": [],
-      "current_mr": [],
+      "lp": [
+        {
+          "name": "C. VIPER",
+          "lp": 25448
+        }
+      ],
+      "current_mr": [
+        {
+          "name": "C. VIPER",
+          "mr": 1500
+        }
+      ],
       "highest_mr": []
     },
     "1724885103": {
@@ -818,13 +828,13 @@
       "lp": [
         {
           "name": "RYU",
-          "lp": 317310
+          "lp": 317910
         }
       ],
       "current_mr": [
         {
           "name": "RYU",
-          "mr": 1538
+          "mr": 1601
         }
       ],
       "highest_mr": [
