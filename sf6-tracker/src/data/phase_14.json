@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T13:31:33.939821-06:00",
+  "last_updated": "2026-12-31T23:26:05.039351-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -278,7 +278,7 @@
       "lp": [
         {
           "name": "M. BISON",
-          "lp": 100383
+          "lp": 100733
         },
         {
           "name": "ARJUN",
@@ -288,7 +288,7 @@
       "current_mr": [
         {
           "name": "M. BISON",
-          "mr": 1763
+          "mr": 1777
         },
         {
           "name": "ARJUN",
@@ -298,7 +298,7 @@
       "highest_mr": [
         {
           "name": "M. BISON",
-          "mr": 1763
+          "mr": 1777
         },
         {
           "name": "ARJUN",
@@ -518,16 +518,21 @@
       "lp": [
         {
           "name": "C. VIPER",
-          "lp": 25448
+          "lp": 27008
         }
       ],
       "current_mr": [
         {
           "name": "C. VIPER",
-          "mr": 1500
+          "mr": 1474
         }
       ],
-      "highest_mr": []
+      "highest_mr": [
+        {
+          "name": "C. VIPER",
+          "mr": 1509
+        }
+      ]
     },
     "1724885103": {
       "username": "CHNK | Nate",
@@ -568,7 +573,7 @@
       "lp": [
         {
           "name": "A.K.I.",
-          "lp": 461607
+          "lp": 461717
         },
         {
           "name": "RYU",
@@ -586,7 +591,7 @@
       "current_mr": [
         {
           "name": "A.K.I.",
-          "mr": 1705
+          "mr": 1700
         },
         {
           "name": "AKUMA",
@@ -604,7 +609,7 @@
       "highest_mr": [
         {
           "name": "A.K.I.",
-          "mr": 1705
+          "mr": 1714
         },
         {
           "name": "AKUMA",
