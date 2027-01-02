@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T22:54:24.578848-06:00",
+  "last_updated": "2027-01-02T11:54:38.594598-06:00",
   "players": {
     "4000629934": {
       "username": "FroggyAirplane",
@@ -278,7 +278,7 @@
       "lp": [
         {
           "name": "M. BISON",
-          "lp": 100733
+          "lp": 104513
         },
         {
           "name": "ARJUN",
@@ -288,7 +288,7 @@
       "current_mr": [
         {
           "name": "M. BISON",
-          "mr": 1777
+          "mr": 1764
         },
         {
           "name": "ARJUN",
@@ -298,7 +298,7 @@
       "highest_mr": [
         {
           "name": "M. BISON",
-          "mr": 1777
+          "mr": 1784
         },
         {
           "name": "ARJUN",
@@ -312,7 +312,7 @@
       "lp": [
         {
           "name": "MARISA",
-          "lp": 268546
+          "lp": 268948
         },
         {
           "name": "ELENA",
@@ -322,7 +322,7 @@
       "current_mr": [
         {
           "name": "MARISA",
-          "mr": 1572
+          "mr": 1582
         },
         {
           "name": "ELENA",
@@ -653,7 +653,7 @@
       "lp": [
         {
           "name": "ED",
-          "lp": 359177
+          "lp": 359417
         },
         {
           "name": "A.K.I.",
@@ -691,7 +691,7 @@
       "current_mr": [
         {
           "name": "ED",
-          "mr": 1604
+          "mr": 1614
         },
         {
           "name": "GUILE",
